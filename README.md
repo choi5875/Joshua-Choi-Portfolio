@@ -71,7 +71,7 @@ My English portfolio reflects my growth in writing, metacognition, literary anal
 
 **Keywords:** Metacognition, literary analysis, critical thinking, creativity, communication, privacy.
 
-[Download the English Portfolio (PDF)]()
+[Download the English Portfolio](english-portfolio.pdf)
 
 ### 5. Media Literacy, Technology, and Society
 
@@ -79,7 +79,7 @@ My Media Studies coursework helped me understand how digital media influences pe
 
 **Keywords:** Media literacy, algorithmic personalization, misinformation, digital responsibility, online harassment.
 
-[Download the full Media Studies reflection (DOCX)](artifacts/media-studies.docx)
+[View my Media Studies Reflection](essay.docx)
 
 ### 6. Academic Failure and Personal Growth
 
