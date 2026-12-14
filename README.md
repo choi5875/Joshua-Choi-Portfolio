@@ -1,6 +1,6 @@
 # Joshua Choi | Computer Science Portfolio
 
-University of St. Thomas | CISC 480: Senior Capstone | Fall 2026
+University of St. Thomas | CISC 480: Senior Capstone
 
 ## About Me
 
