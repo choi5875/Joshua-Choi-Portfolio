@@ -71,7 +71,7 @@ My English portfolio reflects my growth in writing, metacognition, literary anal
 
 **Keywords:** Metacognition, literary analysis, critical thinking, creativity, communication, privacy.
 
-[Download the English Portfolio](english-portfolio.pdf)
+[View my English Portfolio](english-portfolio.pdf)
 
 ### 5. Media Literacy, Technology, and Society
 
