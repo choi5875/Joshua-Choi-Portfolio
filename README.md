@@ -79,7 +79,7 @@ My Media Studies coursework helped me understand how digital media influences pe
 
 **Keywords:** Media literacy, algorithmic personalization, misinformation, digital responsibility, online harassment.
 
-[View my Media Studies Reflection](essay.docx)
+[View my Media Studies Reflection](media-reflection.pdf)
 
 ### 6. Academic Failure and Personal Growth
 
